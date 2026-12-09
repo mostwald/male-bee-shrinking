@@ -9,10 +9,11 @@ Shrinking body size is a pervasive consequence of global change, with implicatio
 
 **CA_size_analysis.R** is the main script for the analysis presented in the paper. Uses grid_filtered_CA_size_data.csv as input.
 
-**CA_size_figures.R** produces the figures in the paper. Run CA_size_analysis.R
+**CA_size_figures.R** produces the figures in the paper. Run CA_size_analysis.R first to get required objects for figures.
 
-**CA_size_spatiotemporal binning.R** is the script which takes all specimen data and filters them into 150x150km spatiotemporal bins, as described in the methods. Takes before_filtering_CA_size_data.csv as input and produces produces grid_filtered_CA_size_data.csv, which is used for the main analysis.
+**CA_size_binning.R** is the script which takes all specimen data and filters them into 150x150km spatiotemporal bins, as described in the methods. Takes before_filtering_CA_size_data.csv as input and produces produces grid_filtered_CA_size_data.csv, which is used for the main analysis.
 
+**CA_size_climate_extraction.R** extracts climate and land use data from PRISM, HISDAC, and HYDE rasters for the analysis.
 
 ### Data:
 

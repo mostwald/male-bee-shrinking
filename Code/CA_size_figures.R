@@ -2,7 +2,7 @@
 # Figures script
 # December 2026
 #
-# Requires data and objects from 03_CA_size_analysis.R
+# Requires data and objects from CA_size_analysis.R
 # Environmental maps (Fig. 4b) need the PRISM, HYDE and HISDAC rasters
 
 #### Setup ####
